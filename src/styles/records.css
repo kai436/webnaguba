@@ -1,0 +1,80 @@
+.records-container {
+  padding: 20px;
+  color: white;
+  background-color: #1e1e2f;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.records-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.records-form input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  flex: 1;
+}
+
+.records-form button {
+  padding: 8px 16px;
+  background-color: #6b5dfa;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.records-form button:hover {
+  background-color: #5946c6;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.record-card {
+  background-color: #2a2a3d;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.record-card p {
+  margin: 5px 0;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+.actions button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.actions .edit {
+  background-color: #28a745;
+  color: white;
+}
+
+.actions .edit:hover {
+  background-color: #218838;
+}
+
+.actions .delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.actions .delete:hover {
+  background-color: #c82333;
+}

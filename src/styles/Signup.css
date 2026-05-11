@@ -1,0 +1,66 @@
+/* login.css & signup.css - same for consistent style */
+.auth-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #1f2937; /* dark background like your mobile */
+  border-radius: 15px;
+  color: #f9fafb;
+  font-family: "Arial", sans-serif;
+  text-align: center;
+}
+
+.auth-container h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.auth-container p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 14px 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: none;
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+.auth-container input::placeholder {
+  color: #9ca3af;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  background-color: #7c3aed; /* purple button */
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-container button:hover {
+  background-color: #9333ea;
+}
+
+.auth-container span {
+  color: #7c3aed;
+  cursor: pointer;
+}
+
+.error-msg {
+  background-color: #b91c1c;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}

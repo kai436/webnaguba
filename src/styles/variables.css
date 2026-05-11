@@ -1,0 +1,14 @@
+:root {
+  --bg-dark: #1e2236;
+  --card-dark: #2a2f42;
+  --input-dark: #363c53;
+  --text-light: #ffffff;
+  --text-muted: #8c8c8c;
+  --primary: #7a7cff;
+  --success: #4cd964;
+  --danger: #ff4d4f;
+  --warning: #ffa500;
+  --font-large: 24px;
+  --font-medium: 18px;
+  --font-small: 14px;
+}
